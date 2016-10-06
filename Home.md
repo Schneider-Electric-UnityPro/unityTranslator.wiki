@@ -1,5 +1,5 @@
 Welcome to the unityTranslator wiki!
-# What for?
+# unityTranslator 
 the Unity Translator project is a simple example showing how to get benefit of Schneider-Electric UnityPro™ automation interface to translate user application.
 This sample allow to
 - extract the translatable resources from the project
